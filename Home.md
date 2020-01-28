@@ -20,6 +20,6 @@ Development of Automatic winding machine,Volume:02.
 1.Edited by Kim Gandhi(5th November 2019),Woven Textile Principles Technologies and Applications,2nd edition.
 
 ### Web Page:
-1.Published on 07 August 2018,Automatic winding machine,Amazing idea,science school project 2018.Retrieved from  https://youtu.be/pLotAKkUww
+1.Published on 07 August 2018,Automatic winding machine,Amazing idea,science school project 2018.Retrieved from  https://youtu.be/pLotAKkUkww
 
 2.Published on 05 August 2018,DIY Arduino based automatic motor winding machine.Retrieved from  https://youtu.be/05jpsSEF_Qs
