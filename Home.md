@@ -8,6 +8,8 @@
 | |**Mechanical**|
 |4|Coupler|Flexible couplings are designed to accommodate misalignment between shafts and various types of load conditions.|International Research Journal of Engineering and Technology (IRJET) e-ISSN: 2395-0056  Volume: 05 Issue: 06/June -2018 www.irjet.net p-ISSN: 2395-0072|
 |5|Linear bearing|A rolling-element bearing is generally composed of a sleeve-like outer ring and several rows of balls retained by cages. The cages are originally machined from solid metal and are quickly replaced by stampings.|International Research Journal of Engineering and Technology (IRJET) e-ISSN: 2395-0056  Volume: 05 Issue: 06/June -2018                 www.irjet.net p-ISSN: 2395-0072|
+
+
 ## References
 ### Journal:
 1.Prajval Vaskar,Suraj Zambare,Shraddha Waje,Rushabh Vhora,Issue:06/June-2018, International Research Journal of 
