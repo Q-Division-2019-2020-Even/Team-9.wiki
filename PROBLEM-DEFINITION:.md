@@ -17,17 +17,18 @@ Wire winded coils are used in motors,solenoids,inductors and many other electric
 
 ##  Identifying Client's Objectives :
 
-|Sl.no |###  Objectives|
+|Sl.no | Objectives|
 |--|--|
 |1| Machine should be automatic.| 
 |2 |Machine should be portable.| 
 |3 | Machine should be User-friendly.| 
 
- ### Problem definition version: Design a automatic winding machine, which is portable and user-friendly. 
+ ### Problem definition version: Design a automatic winding machine, which is portable and user-friendly.
 
 ##  Identify constraints:
  
 |Sl.no| Constraints |
+|--|--|
 |1|Dimensions  5sq.cm.  |
 |2| Machine should fix at least twenty turns per minute.| 
 |3|The machine should work for  10 min continuously. |
@@ -54,3 +55,6 @@ Wire winded coils are used in motors,solenoids,inductors and many other electric
 |12| Release the winded roller|
 
 ###  Problem definition version :- Design a automatic winding machine, which is  portable and user-friendly. Machine must not exceed the volume of 5sq.cm, should be able to wind 20 turns  per minute, budget to build should not exceed Rs. 2500 and it should work for 10 min.Machine should indicate the user after capping process is completed and should not do capping in case if bottle is empty/partially filled.
+***
+
+***
