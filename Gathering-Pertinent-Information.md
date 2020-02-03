@@ -1,5 +1,10 @@
-# Gathering Pertinent Information
-## Existing solutions
+## # Gathering Pertinent Information:
+
+## Kind of information sources are searched through:
+ Internet, YouTube videos, journals, books, online sites and collect information about existing products.
+
+## Existing solutions:
+
 1.High Stepping Automatic Coil Winder project that was featured in the June 2005 issue of Nuts & Volts magazine and authored by Robert Lang.The Automatic Coil Winder was created to facilitate the unattended winding of coils and also as a introductory learning tool in precision object positioning.
 
 ![Automatic coil winding machine](https://www.theprojectasylum.com/electronicsprojects/automaticcoilwinder/pic-based-automatic-coil-winder-control-unit/coil-winder-pic-based-control-unit-large-image.jpg)
@@ -7,6 +12,9 @@
 2.Coils are used for an abundance of projects, but are not very easy to make. Often, coils require 100's and sometimes 1000's of turns. Doing this by hand is extremely difficult, so I made my own coil winding jig that uses a pedometer to automatically count how many turns the coil is. 
 
 ![Coil winder with automatic counter](https://cdn.instructables.com/FVP/79PZ/HDRS5Y0I/FVP79PZHDRS5Y0I.LARGE.jpg?auto=webp&width=1024&height=1024&fit=bounds)
+
+## DIY projects:
+From youtube.(https://youtu.be/05jpsSEF_Qs and https://youtu.be/pLotAKkUkww).
 
 |Sl.No.|Components or Parts used Electronics/Mechanical|Mechanism/working Principle Identified|Links|
 |--|--|--|--|
