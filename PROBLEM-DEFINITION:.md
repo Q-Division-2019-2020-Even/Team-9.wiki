@@ -3,13 +3,13 @@
 ## Need statement:
 Wire winded coils are used in motors,solenoids,inductors and many other electrical equipments. Today,coil windings are no more preferred  by labors. Industrial machines are much efficient and fast in doing this job.An industry which manufactures such machines is interested in making ready a small scale demo machine.
 
-### 1.1 Question and answers:
+### Question and answers:
 
 |Sl.no|Questions |Answer| Objective / Function / constraint|
 |--|--|--|--|
 |1|Should the machine be automatic or manual? |The Machine should be automatic |Objective| 
 |2|Machine should be fixed or portable? |The Machine should be portable| Objective| 
-|3|What should be the Size of Machine?| Dimensions : 5 sq.m | Constraint|
+|3|What should be the Size of Machine?| Dimensions : 5 sq.m  and should be light weighted.| Constraint|
 |4|How many turns should be fixed per minute?| At least 20 turns per minute| Constraint| 
 |5|Should the machine be user friendly? |Yes |Objective |
 |6|Should the machine notify after winding?|Yes|Function|
@@ -42,9 +42,10 @@ Wire winded coils are used in motors,solenoids,inductors and many other electric
 |3|The machine should work for  10 min continuously. |
 |4| Machine should be durable for 3 to 4 uses. |
 |5|Cost of the machine should be within Rs-2500. |
+|6|Machine should be light weighted.|
 
 ### Problem definition version :-
- Design a automatic winding machine, which is  portable and user-friendly. Machine must not exceed the size of 5sq.m, should be able to wind 20 turns  per minute, budget to build should not exceed Rs. 2500 and it should work for 10 min.
+ Design a automatic winding machine, which is  portable and user-friendly. Machine must not exceed the size of 5 sq.m and should be light weighted, should be able to wind 20 turns  per minute , budget to build should not exceed Rs. 2500 and it should work for 10 min.
 
  ##  Establish Functions :
 
@@ -66,5 +67,4 @@ Wire winded coils are used in motors,solenoids,inductors and many other electric
 |14|Store the Satin ribbon.|
 
 ###  Problem definition version :- 
-Design a automatic winding machine, which is  portable and user-friendly. Machine must not exceed the size of 5 sq.m, should be able to wind 20 turns  per minute, budget to build should not exceed Rs. 2500 and it should work for 10 min.Machine should hold satin ribbon and roller , it should indicate the user after winding process is completed, 
-should count number of turns and it should sense the defective satin ribbon and it should give provision to refill satin ribbon.
+Design a automatic winding machine, which is  portable and user-friendly. Machine must not exceed the size of 5 sq.m and should be light weighted, should be able to wind 20 turns  per minute, budget to build should not exceed Rs. 2500 and it should work for 10 min.Machine should hold satin ribbon and roller , it should indicate the user after winding process is completed, should count number of turns and it should sense the defective satin ribbon and it should give provision to refill satin ribbon.
