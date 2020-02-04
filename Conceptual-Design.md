@@ -16,3 +16,5 @@
 |+Score||||||
 |-Score||||||
 |**Total**|||||
+
+The Best Concept selected is Design Idea  .
