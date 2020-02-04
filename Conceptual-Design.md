@@ -8,8 +8,11 @@
 
 ***
 Design Idea 1:
-
-
+![Design Idea 1](https://user-images.githubusercontent.com/60169831/73772045-7701bd00-47a5-11ea-9ad4-58a4bbf19b72.jpg)
+Design Idea 2:
+![Design Idea 2](https://user-images.githubusercontent.com/60169831/73772055-7bc67100-47a5-11ea-8522-8b2978bf91d3.jpg)
+Design Idea 3:
+![Design Idea 3](https://user-images.githubusercontent.com/60169831/73772061-7e28cb00-47a5-11ea-9c0e-69be276cd880.jpg)
 
 ## PUGH  Chart
 |**Objective**|**Weightage**|**Design Idea 1**|**Design Idea 2**|**Design Idea 3**|**Design Idea 4**|
