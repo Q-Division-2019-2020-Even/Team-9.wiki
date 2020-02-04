@@ -7,6 +7,10 @@
 |User Friendly|4|
 
 ***
+Design Idea 1:
+
+
+
 ## PUGH  Chart
 |**Objective**|**Weightage**|**Design Idea 1**|**Design Idea 2**|**Design Idea 3**|**Design Idea 4**|
 |--|--|--|--|--|--|
