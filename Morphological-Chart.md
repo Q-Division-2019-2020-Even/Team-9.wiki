@@ -8,7 +8,6 @@
 |Satin Ribbon Sensor|![thread sensor](https://user-images.githubusercontent.com/60140900/73720953-29576700-4749-11ea-81db-14aa194dd1ee.jpg)|![Colour sensor](https://user-images.githubusercontent.com/60140900/73741318-012f2e80-4770-11ea-8617-eff821416121.jpg)|![Digital Sensor](https://user-images.githubusercontent.com/60140900/73741362-1906b280-4770-11ea-9eeb-f8867d65aa72.jpg)|![Sensor](https://user-images.githubusercontent.com/60140900/73741385-2623a180-4770-11ea-8ab1-fc3684580d69.jpg)
 |Defective Satin Ribbon Sensor|![Thread break Sensor](https://user-images.githubusercontent.com/60140900/73720962-2ceaee00-4749-11ea-9317-09068b7d6257.jpg)|![thread break detector](https://user-images.githubusercontent.com/60140900/73720979-33796580-4749-11ea-843f-11eca4bf0992.gif)|
 |Switch on/off Mechanism|![maxresdefault](https://user-images.githubusercontent.com/60140900/73744577-0f347d80-4777-11ea-925b-8306583c229c.jpg)|![Red-switch-on-off-button](https://user-images.githubusercontent.com/60140900/73744576-0f347d80-4777-11ea-9c53-b692bccf1562.jpg)|![on-and-off-toggle-switch-button-red-and-green-vector-14282624](https://user-images.githubusercontent.com/60140900/73744604-25dad480-4777-11ea-806a-bf25aa74ddcb.jpg)|![Button](https://user-images.githubusercontent.com/60140900/73744611-2a9f8880-4777-11ea-9f45-421e2c569e3d.jpg)|
-
-|Cut the material|
+|Cut the material|![Scissor](https://user-images.githubusercontent.com/60140900/73744878-baddcd80-4777-11ea-9191-e99d66330f4e.jpg)|
 
 |Count the number of turns|
