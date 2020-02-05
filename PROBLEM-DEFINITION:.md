@@ -29,6 +29,7 @@ Wire winded coils are used in motors,solenoids,inductors and many other electric
 |1| Machine should be automatic.| 
 |2 |Machine should be portable.| 
 |3 | Machine should be User-friendly.| 
+|4|Machine should be light weighted.|
 
  ### Problem definition version:
  Design a automatic winding machine, which is portable and user-friendly.
@@ -42,7 +43,7 @@ Wire winded coils are used in motors,solenoids,inductors and many other electric
 |3|The machine should work for  10 min continuously. |
 |4| Machine should be durable for 3 to 4 uses. |
 |5|Cost of the machine should be within Rs-2500. |
-|6|Machine should be light weighted.|
+
 
 ### Problem definition version :-
  Design a automatic winding machine, which is  portable and user-friendly. Machine must not exceed the size of 5 sq.m and should be light weighted, should be able to wind 20 turns  per minute , budget to build should not exceed Rs. 2500 and it should work for 10 min.
