@@ -5,6 +5,7 @@
 |Automatic|8|
 |Portability|7|
 |User Friendly|4|
+|Cost|6|
 
 ***
 ## Design Idea 1:
