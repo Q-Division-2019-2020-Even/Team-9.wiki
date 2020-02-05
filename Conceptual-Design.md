@@ -13,7 +13,7 @@
 
 ## Design Idea 2:
 
-![Design Idea 2](https://user-images.githubusercontent.com/60169831/73800413-979a3900-47de-11ea-9f40-d3484f8a4a5e.jpg)
+![Design Idea 2](https://user-images.githubusercontent.com/60169831/73806727-4abf5e00-47f0-11ea-9546-cca93fd38396.jpeg)
 
 ## Design Idea 3:
 
