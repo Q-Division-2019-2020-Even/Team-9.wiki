@@ -9,26 +9,16 @@
 ***
 ## Design Idea 1:
 
-![Design Idea 1](https://user-images.githubusercontent.com/60169831/73772045-7701bd00-47a5-11ea-9ad4-58a4bbf19b72.jpg)
+![Design Idea 1](https://user-images.githubusercontent.com/60169831/73800408-949f4880-47de-11ea-90f1-b0e04192f3e3.jpg)
 
 ## Design Idea 2:
 
-![Design Idea 2](https://user-images.githubusercontent.com/60169831/73772055-7bc67100-47a5-11ea-8522-8b2978bf91d3.jpg)
+![Design Idea 2](https://user-images.githubusercontent.com/60169831/73800413-979a3900-47de-11ea-9f40-d3484f8a4a5e.jpg)
 
 ## Design Idea 3:
 
-![Design Idea 3](https://user-images.githubusercontent.com/60169831/73772061-7e28cb00-47a5-11ea-9c0e-69be276cd880.jpg)
+![Design Idea 3](https://user-images.githubusercontent.com/60169831/73800417-99fc9300-47de-11ea-8f9d-38ac9bd4612c.jpg)
 
 ## Design Idea 4:
 
-## PUGH  Chart
-|**Objective**|**Weightage**|**Design Idea 1**|**Design Idea 2**|**Design Idea 3**|**Design Idea 4**|
-|--|--|--|--|--|--|
-|Automatic|8|Datum|||||
-|Portability|7|Datum||||
-|User Friendly|4|Datum||||
-|+Score||||||
-|-Score||||||
-|**Total**|||||
-
-The Best Concept selected is Design Idea  .
+![Design Idea 4](https://user-images.githubusercontent.com/60169831/73800420-9c5eed00-47de-11ea-89cb-d2d630040374.jpg)
