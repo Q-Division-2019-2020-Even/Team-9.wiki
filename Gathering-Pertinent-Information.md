@@ -14,7 +14,11 @@
 ![Coil winder with automatic counter](https://cdn.instructables.com/FVP/79PZ/HDRS5Y0I/FVP79PZHDRS5Y0I.LARGE.jpg?auto=webp&width=1024&height=1024&fit=bounds)
 
 ## DIY projects:
-From youtube.(https://youtu.be/05jpsSEF_Qs and https://youtu.be/pLotAKkUkww).
+From youtube
+1. https://youtu.be/05jpsSEF_Qs 
+2. https://youtu.be/pLotAKkUkww
+3. https://youtu.be/tsxu_KMYnTs
+4. https://youtu.be/EQAbjVUMcCc
 
 |Sl.No.|Components or Parts used Electronics/Mechanical|Mechanism/working Principle Identified|Links|
 |--|--|--|--|
@@ -31,6 +35,9 @@ From youtube.(https://youtu.be/05jpsSEF_Qs and https://youtu.be/pLotAKkUkww).
 
 2.Published on 05 August 2018,DIY Arduino based automatic motor winding machine.Retrieved from  https://youtu.be/05jpsSEF_Qs
 
+3.Published on 01 January 2019,DIY Thread winding machine arduino based.Retrieved from  https://youtu.be/tsxu_KMYnTs
+
+4.Published on 25 February 2018,Make A DIY coil Winder.Retrieved from https://youtu.be/EQAbjVUMcCc
 
 ## References
 ### Journal:
