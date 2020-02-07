@@ -12,13 +12,12 @@ Wire winded coils are used in motors,solenoids,inductors and many other electric
 |3|What should be the Size of Machine?| Dimensions : 2*2 sq.ft.| Constraint|
 |4|How many turns should be fixed per minute?| At least 20 turns per minute| Constraint| 
 |5|Should the machine be user friendly? |Yes |Objective |
-|6|Should the machine notify after winding?|Yes|Function|
-|7|Should it detect the number of turns?|Yes|Function|
-|8|Should it sense the  satin ribbon?|Yes|Function? |
-|9|It should indicate after completion of process?|Yes|Function|   
-|10|It should give provision to refill satin ribbon?|Yes|Function |
-|11| How much machine can cost? |Try to make it within Rs 2500| Constraint  |
-|12|can it store the satin ribbon?|Yes|Function |
+|6|Should it detect the number of turns?|Yes|Function|
+|7|Should it sense the  satin ribbon?|Yes|Function? |
+|8|Should it indicate after completion of process?|Yes|Function|   
+|9|Should it give provision to refill satin ribbon?|Yes|Function |
+|10| How much machine can cost? |Try to make it within Rs 2500| Constraint  |
+|11|can it store the satin ribbon?|Yes|Function |
 
 ##  Identifying Client's Objectives :
 
@@ -30,7 +29,7 @@ Wire winded coils are used in motors,solenoids,inductors and many other electric
 |4|Machine should be light weighted.|
 
  ### Problem definition version:
- Design a automatic winding machine, which is portable and user-friendly.
+ Design a automatic winding machine, which is portable and user-friendly and should be light weighted.
 
 ##  Identify constraints:
  
