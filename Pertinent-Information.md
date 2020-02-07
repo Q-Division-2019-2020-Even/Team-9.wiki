@@ -1,4 +1,4 @@
-## # Gathering Pertinent Information:
+# Pertinent Information:
 
 ## Kind of information sources are searched through:
  Internet, YouTube videos, journals, books, online sites and collect information about existing products.
