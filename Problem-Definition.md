@@ -19,6 +19,14 @@ Wire winded coils are used in motors,solenoids,inductors and many other electric
 |10| How much machine can cost? |Try to make it within Rs 2500| Constraint  |
 |11|can it store the satin ribbon?|Yes|Function |
 
+## Basic Survey and Requirements:
+|Sl.No|Observation from survey|Requirements|
+|--|--|--|
+|1|Weight of the machine|It should be light weighted|
+|2|Number of operation|Machine should be durable for 5 to 6 uses|
+|3|Cost|Machine should be built within budget|
+|4|Materials to be used|Material should be inexpensive|
+
 ##  Identifying Client's Objectives :
 
 |Sl.no | Objectives|
@@ -38,7 +46,7 @@ Wire winded coils are used in motors,solenoids,inductors and many other electric
 |1|Dimensions  2*2 sq.ft|
 |2| Machine should fix at least twenty turns per minute.| 
 |3|The machine should work for  10 min continuously. |
-|4| Machine should be durable for 3 to 4 uses. |
+|4| Machine should be durable for 5 to 6 uses.|
 |5|Cost of the machine should be within Rs-2500.|
 
 
