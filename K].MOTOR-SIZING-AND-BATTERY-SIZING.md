@@ -31,7 +31,7 @@ Force(F)=m x g =0.014 x 980 =**13.72N**
 
 Torque=F x r x f=13.72 x 1.0 x 1.5=**20.58kg-cm**
 
-**2)Servo MOTOR 2:**
+**3)Servo MOTOR 2:**
 
 Mass (m)=3g =0.003 kg
 
