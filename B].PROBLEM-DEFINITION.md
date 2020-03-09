@@ -63,8 +63,7 @@ Design a automatic winding machine, which is portable and user-friendly and shou
 |5|Stand on the floor.|
 |7|Switch on/off machine.|
 |8|Entering number of turns.|
-|9|Manually cut the ribbon when winding is completed.|
-|10| Release the winded spool.|
+|9|Cut the thread when winding is completed.|
 
 ###  Problem definition version :- 
-Design a automatic winding machine, which is  portable and user-friendly and should be light weighted. Machine must not exceed the size of 2*2 sq.ft,should be able to wind 20 turns  per minute, budget to build should not exceed Rs. 2500 and it should work for 10 min.Machine should hold thread and spool , it should indicate the user after winding process is completed, should count number of turns and it should give provision to refill thread.
+Design a automatic winding machine, which is  portable and user-friendly and should be light weighted. Machine must not exceed the size of 2*2 sq.ft,should be able to wind 20 turns  per minute, budget to build should not exceed Rs. 2500 and it should work for 10 min.Machine should hold thread and spool , it should indicate the user after winding process is completed and it should give provision to refill thread.
