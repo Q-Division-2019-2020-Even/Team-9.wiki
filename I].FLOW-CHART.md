@@ -1,3 +1,3 @@
 # FLOW CHART
 
-![Automatic winding machine Flow chart](https://user-images.githubusercontent.com/60169831/76166716-aa5db000-6186-11ea-83f3-19d12846303a.jpg)
+![Automatic winding machine Flow chart](https://user-images.githubusercontent.com/60169831/76307411-c8debb00-62ee-11ea-9267-58f6525985a2.jpg)
