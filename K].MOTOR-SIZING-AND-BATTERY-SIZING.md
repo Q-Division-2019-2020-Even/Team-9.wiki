@@ -32,6 +32,6 @@ Force(F)=m x g =0.035 x 980 =**34.3N**
 Torque=F x r x f=34.3 x 1.0 x 1.5=**51.45kg-cm**
 
 |Sl.No|Motor Type|Torque(in kg-cm)|R.P.M|Current Consumption|Voltage Required(in volt)|
-|--|--|--|--|--|
+|--|--|--|--|--|--|
 |1|DC Motor|6.0637|15|300mA|12|
-|2|Servo Motor|51.45|
+|2|Servo Motor|51.45|-||5|
