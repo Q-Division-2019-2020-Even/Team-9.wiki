@@ -1,4 +1,4 @@
-# Function Specification
+# Function Specifications
 
 |Functions|Specifications|
 |--|--|
