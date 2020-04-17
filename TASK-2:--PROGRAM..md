@@ -12,8 +12,11 @@ Servo S;
 void setup()
 
 { 
+
   pinMode(8, OUTPUT);
-  pinMode(9, OUTPUT); 
+
+  pinMode(9, OUTPUT);
+ 
 }
 
 void loop()
