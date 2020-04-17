@@ -1,1 +1,8 @@
-Welcome to the Team-9 wiki!
+Team 9
+
+|Roll No|Name|USN No|
+|--|--|--|
+|1705|Madhura|01FE19BCS285|
+|1707|Abhay|01FE19BCS287|
+|1755|Niklesh|01FE19BEC292|
+|1767|Shweta|01FE19BCS|
