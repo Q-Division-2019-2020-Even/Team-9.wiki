@@ -1,110 +1,44 @@
 # Program for Arduino.
 
 #include <Servo.h> 
-
-int i;
- 
+int i; 
 int n=15;
- 
-Servo S;
 
+int ledPin = 8;                               //LED to indicate completion of winding
+
+int servoPin = 5;                            //Pin for servo motor
+
+int motorPin1 = 3;                           //Pin for DC motor
+int motorPin2 = 4;                           //Pin for DC motor
+
+ 
+Servo Servo;                                 // Create a servo object
 
 void setup()
-
 { 
-
-  pinMode(8, OUTPUT);
-
-  pinMode(9, OUTPUT);
- 
+  pinMode(ledPin, OUTPUT);
 }
-
 void loop()
-
 { 
     
-   S.attach(5);
-                  
-   digitalWrite(8, HIGH);
-
-   delay(2000);
-
-   digitalWrite(8, LOW);
-
-
-   digitalWrite(3, HIGH);
-
-   digitalWrite(4, LOW);
-      
+   Servo.attach(servoPin);                  //We need to attach the servo to the used pin number
+  
+   digitalWrite(motorPin1, HIGH);           //Starting the DC motor with maximum speed in clockwise direction by which winding starts
+   digitalWrite(motorPin2, LOW);      
   
    for (i =0; i <= 15; i++)
-
    {
-   S.write(0);
- 
-   S.write(90);
- 
-   S.write(0);
- 
+   Servo.write(0);                          //Linear motion of wool
+   Servo.write(90);                         //Servo motor goes from 0 degree to 90 degrees and then back to 0 degree (to and fro motion) 
+   Servo.write(0); 
    }
-
-   S.detach();
- 
+   Servo.detach();                          //Stop servo motor which stops linear motion
    
-   digitalWrite(3, LOW);
-
-   digitalWrite(4, LOW);
-
-
+   digitalWrite(motorPin1, LOW);            //Stop dc motor which stops winding
+   digitalWrite(motorPin2, LOW);
     
-   digitalWrite(9, HIGH);
-
-   delay(2000);
-
-   digitalWrite(9, LOW);
-
-   
-   
-   digitalWrite(6, LOW);
-
-   digitalWrite(7, HIGH);
-
-   delay(4*1000);
-
-
-   
-   digitalWrite(6, LOW);
- 
-   digitalWrite(7, LOW);
-
-
-   
-   digitalWrite(3, HIGH);
-
-   digitalWrite(4, LOW); 
- 
-   delay(1000);
-
-
-   
-   digitalWrite(3, LOW);
-
-   digitalWrite(4, LOW); 
-
-
-  
-   digitalWrite(6, HIGH);
-
-   digitalWrite(7, LOW);
-
-   delay(4*1000);
-
-
-   
-   digitalWrite(6, LOW); 
-
-   digitalWrite(7, LOW); 
-         
-   delay(1000*60);
+   digitalWrite(ledPin, HIGH);             //Turn the LED on to indicate the completion of winding(HIGH is the voltage level)
+   delay(2000);                             //Wait for 2 second
+   digitalWrite(ledPin, LOW);              //Turn the LED off by making the voltage LOW   
 
 }
