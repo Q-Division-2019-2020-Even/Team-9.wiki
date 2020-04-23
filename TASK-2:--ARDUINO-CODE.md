@@ -22,6 +22,12 @@ void setup()
 {
 
       pinMode(ledPin, OUTPUT);
+      
+      pinMode(motorPin1, OUTPUT);
+
+      pinMode(motorPin2, OUTPUT);
+
+      Serial.begin(9600);
 
 }
 
