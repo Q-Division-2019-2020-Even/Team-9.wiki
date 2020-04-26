@@ -6,13 +6,13 @@ int i;
 
 int n=15;
 
-int ledPin = 8;                               //LED to indicate completion of winding
+int ledPin = 13;                               //LED to indicate completion of winding
 
-int servoPin = 5;                            //Pin for servo motor
+int servoPin = 9;                            //Pin for servo motor
 
-int motorPin1 = 3;                           //Pin for DC motor
+int motorPin1 = 12;                           //Pin for DC motor
 
-int motorPin2 = 4;                           //Pin for DC motor
+int motorPin2 = 11;                           //Pin for DC motor
 
  
 Servo Servo;                                 // Create a servo object
@@ -22,12 +22,6 @@ void setup()
 {
 
       pinMode(ledPin, OUTPUT);
-      
-      pinMode(motorPin1, OUTPUT);
-
-      pinMode(motorPin2, OUTPUT);
-
-      Serial.begin(9600);
 
 }
 
