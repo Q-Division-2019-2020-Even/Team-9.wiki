@@ -6,22 +6,28 @@ int i;
 
 int n=15;
 
-int ledPin = 13;                               //LED to indicate completion of winding
+int ledPin = 13;                                       //LED to indicate completion of winding
 
-int servoPin = 9;                            //Pin for servo motor
+int servoPin = 9;                                      //Pin for servo motor
 
-int motorPin1 = 12;                           //Pin for DC motor
+int motorPin1 = 11;                                    //Pin for DC motor
 
-int motorPin2 = 11;                           //Pin for DC motor
+int motorPin2 = 12;                                    //Pin for DC motor
 
  
-Servo Servo;                                 // Create a servo object
+Servo servo;                                 // Create a servo object
 
 void setup()
 
 {
 
       pinMode(ledPin, OUTPUT);
+      
+      pinMode(motorPin1,OUTPUT);
+
+      pinMode(motorPin2,OUTPUT);
+
+      Serial.begin(9600);
 
 }
 
@@ -35,7 +41,7 @@ void loop()
 
       digitalWrite(motorPin2, LOW);      
   
-      for (i =0; i <= 15; i++)
+      for (i =0; i <= n; i++)
 
       {
 
@@ -43,8 +49,11 @@ void loop()
 
             Servo.write(90);                         //Servo motor goes from 0 degree to 90 degrees and then back to 0 degree (to and fro motion) 
 
-            Servo.write(0); 
+            delay(1500);                             //Wait for 1.5seconds
 
+            Servo.write(0); 
+ 
+            delay(1500);                            //Wait for 1.5seconds
       }
 
       Servo.detach();                          //Stop servo motor which stops linear motion
