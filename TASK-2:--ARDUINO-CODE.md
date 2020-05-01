@@ -47,7 +47,7 @@ void loop()
 
             Servo.write(0);                          //Linear motion of thread
 
-            Servo.write(90);                         //Servo motor goes from 0 degree to 90 degrees and then back to 0 degree (to and fro motion) 
+            Servo.write(120);                         //Servo motor goes from 0 degree to 120 degrees and then back to 0 degree (to and fro motion) 
 
             delay(1500);                             //Wait for 1.5seconds
 
