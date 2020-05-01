@@ -64,7 +64,7 @@ void loop()
     
       digitalWrite(ledPin, HIGH);             //Turn the LED on to indicate the completion of winding(HIGH is the voltage level)
 
-      delay(2000);                             //Wait for 2 second
+      delay(5000);                             //Wait for 5 second
 
       digitalWrite(ledPin, LOW);              //Turn the LED off by making the voltage LOW   
 
